@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Crafting Modern Vision For Ambitious Brands - Digital experiences that move brands forward.">
+    <title>VISION | Creative Digital Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Arooth</span>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#works" class="nav-link">Works</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#" class="nav-cta magnetic-btn">
+                <span>View All Services</span>
+                <span class="cta-arrow">↗</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-container" id="hero-container">
+        <div class="hero-scene" id="hero-scene">
+            <!-- Mesh Gradient Background - Canvas -->
+            <canvas id="hero-canvas" class="mesh-background" aria-hidden="true"></canvas>
+
+            <!-- Veil Overlay (White/20%) -->
+            <div class="mesh-veil" aria-hidden="true"></div>
+
+            <!-- Background Grid -->
+            <div class="hero-grid"></div>
+
+            <!-- VISION Text -->
+            <div class="vision-text" id="vision-text">
+                <span class="letter letter-v" data-letter="V">V</span>
+                <span class="letter letter-i" data-letter="I">I</span>
+                <span class="letter letter-s" data-letter="S">S</span>
+                <span class="letter letter-i2" data-letter="I">I</span>
+                <span class="letter letter-o" data-letter="O">O</span>
+                <span class="letter letter-n" data-letter="N">N</span>
+            </div>
+
+            <!-- The O Pill -->
+            <div class="hero-o-pill" id="hero-o-pill">
+                <div class="o-inner">
+                    <img src="assets/Hero.jpg" alt="Vision Hero" class="hero-image" id="hero-image">
+                </div>
+            </div>
+
+            <!-- Hero Final State: Side by Side -->
+            <div class="hero-final-layout" id="hero-final-layout">
+                <div class="hero-final-text">
+                    <h1 class="final-title">
+                        <span class="title-line">Crafting Modern</span>
+                        <span class="title-line title-accent">
+                            <span class="title-dash">—</span>
+                            <em>Vision For the</em>
+                        </span>
+                        <span class="title-line">Ambitious Brands</span>
+                    </h1>
+                    <p class="final-description">We blend creativity with strategy to build digital experiences that
+                        move brands forward. From crafting standout websites to unforgettable brand identities.</p>
+                    <a href="#" class="final-cta magnetic-btn">
+                        <span>Get Started Now</span>
+                        <span class="cta-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Description Text (initial) -->
+            <div class="hero-description" id="hero-description">
+                <p>At Arooth, we blend creativity with strategy to build digital experiences that move brands forward.
+                    From crafting standout websites.</p>
+            </div>
+
+            <!-- CTA (initial) -->
+            <a href="#" class="hero-cta-initial magnetic-btn">
+                <span>Get Started Now</span>
+                <span class="cta-arrow">↗</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Text Morphing Section -->
+    <section class="text-morph-section" id="text-morph-section">
+        <!-- SVG Filter for Gooey Effect -->
+        <svg class="gooey-filter" aria-hidden="true" focusable="false">
+            <defs>
+                <filter id="gooey-threshold">
+                    <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0
+                                0 1 0 0 0
+                                0 0 1 0 0
+                                0 0 0 255 -140" />
+                </filter>
+            </defs>
+        </svg>
+
+        <div class="text-morph-container" style="filter: url(#gooey-threshold)">
+            <span class="morph-text morph-text-1"></span>
+            <span class="morph-text morph-text-2"></span>
+        </div>
+    </section>
+
+    <!-- Services Section - DESTRUCTURED -->
+    <section class="manifesto-section services-section" id="services"
+        style="transform: skewY(2deg); margin-top: -80px; padding-top: 150px;">
+        <div class="manifesto-bg-text" style="left: 60%;">SERVICES</div>
+        <div class="manifesto-content" style="transform: skewY(-2deg);">
+            <div class="manifesto-col col-left reveal-on-scroll reveal-skew">
+                <h2 class="manifesto-title">
+                    <span class="block-reveal">What We</span>
+                    <span class="block-reveal">Actually Do.</span>
+                </h2>
+                <div class="manifesto-card card-1" style="margin-top: 60px; transform: rotate(-1deg);">
+                    <span class="card-num">01</span>
+                    <h3>Digital Products.</h3>
+                    <p>Websites, applications, and digital experiences that don't just function—they perform.</p>
+                </div>
+            </div>
+            <div class="manifesto-col col-right">
+                <div class="manifesto-card card-2" style="transform: rotate(2deg);">
+                    <span class="card-num">02</span>
+                    <h3>Brand Identity.</h3>
+                    <p>Logos, systems, and guidelines. We build brands that command attention in crowded markets.</p>
+                </div>
+                <div class="manifesto-card card-2"
+                    style="margin-top: -40px; transform: rotate(-1deg); background: rgba(255,107,0,0.05); border-color: rgba(255,107,0,0.2);">
+                    <span class="card-num">03</span>
+                    <h3>Strategy.</h3>
+                    <p>We don't guess. We research, plan, and execute with precision data-driven insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS Section - Awwwards Level -->
+    <section class="process-section" id="process">
+        <div class="process-header reveal-on-scroll">
+            <span class="section-tag">Our Process</span>
+            <h2 class="destructured-title process-title">
+                <span class="title-row">How We</span>
+                <span class="title-row offset-right"><em>Create</em> Magic</span>
+            </h2>
+        </div>
+
+        <div class="process-steps">
+            <!-- Step 01 -->
+            <div class="process-step" data-step="1">
+                <div class="step-number-bg">01</div>
+                <div class="step-content reveal-on-scroll">
+                    <div class="step-label">
+                        <span class="step-number">01</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <h3 class="step-title">DISCOVER</h3>
+                    <p class="step-description">We dive deep into your brand DNA, understanding your vision, audience,
+                        and competitive landscape to craft a strategic foundation.</p>
+                    <div class="step-tags">
+                        <span>Research</span>
+                        <span>Strategy</span>
+                        <span>Analysis</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 02 -->
+            <div class="process-step" data-step="2">
+                <div class="step-number-bg">02</div>
+                <div class="step-content reveal-on-scroll" style="--delay: 0.1s">
+                    <div class="step-label">
+                        <span class="step-number">02</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <h3 class="step-title">DESIGN</h3>
+                    <p class="step-description">Creating unique, bold concepts that push boundaries. Every pixel is
+                        crafted with purpose to deliver unforgettable experiences.</p>
+                    <div class="step-tags">
+                        <span>UI/UX</span>
+                        <span>Prototyping</span>
+                        <span>Iteration</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 03 -->
+            <div class="process-step" data-step="3">
+                <div class="step-number-bg">03</div>
+                <div class="step-content reveal-on-scroll" style="--delay: 0.2s">
+                    <div class="step-label">
+                        <span class="step-number">03</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <h3 class="step-title">DEVELOP</h3>
+                    <p class="step-description">High-performance code meets pixel-perfect design. We build scalable,
+                        lightning-fast solutions using cutting-edge technologies.</p>
+                    <div class="step-tags">
+                        <span>Frontend</span>
+                        <span>Backend</span>
+                        <span>Performance</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 04 -->
+            <div class="process-step" data-step="4">
+                <div class="step-number-bg">04</div>
+                <div class="step-content reveal-on-scroll" style="--delay: 0.3s">
+                    <div class="step-label">
+                        <span class="step-number">04</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <h3 class="step-title">DELIVER</h3>
+                    <p class="step-description">Launch day and beyond. We ensure flawless deployment and provide ongoing
+                        support to keep your brand thriving.</p>
+                    <div class="step-tags">
+                        <span>Launch</span>
+                        <span>Support</span>
+                        <span>Growth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section - DESTRUCTURED (Zig-Zag) -->
+    <section class="manifesto-section about-section" id="about"
+        style="transform: skewY(-2deg); margin-top: -80px; padding-top: 150px; background: #081220;">
+        <div class="manifesto-bg-text" style="left: 40%;">AGENCY</div>
+        <div class="manifesto-content" style="transform: skewY(2deg);">
+            <div class="manifesto-col col-left reveal-on-scroll reveal-skew" style="padding-top: 100px;">
+                <div class="manifesto-card card-1" style="transform: rotate(1deg);">
+                    <span class="card-num">12</span>
+                    <h3>Years Deep.</h3>
+                    <p>We've been in the trenches. We know what works, what doesn't, and how to break the rules
+                        correctly.</p>
+                </div>
+            </div>
+            <div class="manifesto-col col-right">
+                <h2 class="manifesto-title" style="text-align: right;">
+                    <span class="block-reveal">Who We</span>
+                    <span class="block-reveal">Are.</span>
+                </h2>
+                <div class="manifesto-card card-2" style="margin-top: 60px; transform: rotate(-2deg);">
+                    <span class="card-num">∞</span>
+                    <h3>Obsessed.</h3>
+                    <p>Pixel perfection isn't a goal; it's the baseline. We sweat the details so you don't have to.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Design Systems Hero Section -->
+    <section class="design-hero-section" id="design-hero">
+        <div class="design-hero-wrapper">
+            <!-- Animated Gradient Background -->
+            <div class="design-hero-gradient" id="design-hero-gradient"></div>
+
+            <!-- Content -->
+            <div class="design-hero-content">
+                <div class="design-hero-header reveal-on-scroll">
+                    <h2 class="design-hero-title">
+                        Arooth: Design Systems for the Visionary Web
+                    </h2>
+                    <p class="design-hero-description">
+                        Whether you're designing interfaces or building full-scale apps, our tools empower creators to
+                        move fast, stay consistent, and ship beautiful products — every time.
+                    </p>
+
+                    <!-- Animated CTA Buttons -->
+                    <div class="design-hero-ctas" id="design-hero-ctas">
+                        <div class="cta-wrapper cta-dark">
+                            <a href="#" class="design-cta-btn design-cta-primary magnetic-btn">
+                                <span>Start Building</span>
+                            </a>
+                        </div>
+                        <div class="cta-wrapper cta-gradient">
+                            <a href="#" class="design-cta-btn design-cta-secondary magnetic-btn">
+                                <span>Request a demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App Preview Card -->
+                <div class="design-hero-preview reveal-on-scroll" style="--delay: 0.3s">
+                    <div class="preview-fade-overlay"></div>
+                    <div class="preview-card">
+                        <img src="https://tailark.com/_next/image?url=%2Fmail2-light.png&w=3840&q=75" alt="App Preview"
+                            class="preview-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brands Grid -->
+            <div class="design-hero-brands reveal-on-scroll" style="--delay: 0.5s">
+                <div class="brands-grid">
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/loops.svg" alt="Loops" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/pwc.svg" alt="PWC" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/resend.svg" alt="Resend" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/udio.svg" alt="Udio" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/krea.svg" alt="Krea" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="https://assets.rapidui.dev/brands/gopuff.svg" alt="GoPuff" class="brand-logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT Section - Awwwards Level -->
+    <section class="impact-section" id="impact">
+        <div class="impact-line-top"></div>
+
+        <div class="impact-container">
+            <!-- Stat 1 -->
+            <div class="impact-stat reveal-on-scroll">
+                <div class="impact-number-wrap">
+                    <span class="impact-number counter" data-target="500">0</span>
+                    <span class="impact-suffix">+</span>
+                </div>
+                <div class="impact-text">
+                    <h3>Projects</h3>
+                    <p>Delivered Worldwide</p>
+                </div>
+            </div>
+
+            <div class="impact-divider"></div>
+
+            <!-- Stat 2 -->
+            <div class="impact-stat reveal-on-scroll" style="--delay: 0.1s">
+                <div class="impact-number-wrap">
+                    <span class="impact-number counter" data-target="98">0</span>
+                    <span class="impact-suffix">%</span>
+                </div>
+                <div class="impact-text">
+                    <h3>Client</h3>
+                    <p>Satisfaction Rate</p>
+                </div>
+            </div>
+
+            <div class="impact-divider"></div>
+
+            <!-- Stat 3 -->
+            <div class="impact-stat reveal-on-scroll" style="--delay: 0.2s">
+                <div class="impact-number-wrap">
+                    <span class="impact-prefix">$</span>
+                    <span class="impact-number counter" data-target="50">0</span>
+                    <span class="impact-suffix">M</span>
+                </div>
+                <div class="impact-text">
+                    <h3>Revenue</h3>
+                    <p>Generated for Clients</p>
+                </div>
+            </div>
+
+            <div class="impact-divider"></div>
+
+            <!-- Stat 4 -->
+            <div class="impact-stat reveal-on-scroll" style="--delay: 0.3s">
+                <div class="impact-number-wrap">
+                    <span class="impact-number counter" data-target="12">0</span>
+                    <span class="impact-suffix">YRS</span>
+                </div>
+                <div class="impact-text">
+                    <h3>Years of</h3>
+                    <p>Excellence</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="impact-line-bottom"></div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="section-container">
+            <!-- Header -->
+            <div class="destructured-header center reveal-on-scroll">
+                <span class="section-tag">Pricing</span>
+                <h2 class="destructured-title">
+                    <span class="title-row">Simple, <em>Transparent</em></span>
+                    <span class="title-row">Pricing</span>
+                </h2>
+                <p class="pricing-subtitle">Choose the plan that works for you. All plans include access to our platform
+                    and dedicated support.</p>
+            </div>
+
+            <!-- Billing Toggle -->
+            <div class="pricing-toggle reveal-on-scroll">
+                <span class="toggle-label" data-active="true">Monthly</span>
+                <button class="toggle-switch" id="billing-toggle" aria-label="Toggle billing period">
+                    <span class="toggle-thumb"></span>
+                </button>
+                <span class="toggle-label">
+                    Annual <span class="toggle-badge">Save 20%</span>
+                </span>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-grid">
+                <!-- Starter Plan -->
+                <article class="pricing-card glass-card reveal-on-scroll" data-plan="starter">
+                    <div class="pricing-card-header">
+                        <span class="plan-name">STARTER</span>
+                        <div class="plan-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount" data-monthly="50" data-yearly="40">50</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p class="plan-billing">billed monthly</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="feature-check">✓</span> Up to 10 projects</li>
+                        <li><span class="feature-check">✓</span> Basic analytics</li>
+                        <li><span class="feature-check">✓</span> 48-hour support response</li>
+                        <li><span class="feature-check">✓</span> Limited API access</li>
+                        <li><span class="feature-check">✓</span> Community support</li>
+                    </ul>
+                    <a href="#" class="pricing-cta magnetic-btn">
+                        <span>Start Free Trial</span>
+                    </a>
+                    <p class="plan-description">Perfect for individuals and small projects</p>
+                </article>
+
+                <!-- Professional Plan (Popular) -->
+                <article class="pricing-card pricing-card-popular glass-card reveal-on-scroll" data-plan="professional"
+                    style="--delay: 0.1s">
+                    <div class="popular-badge">
+                        <span class="badge-star">★</span>
+                        <span>Popular</span>
+                    </div>
+                    <div class="pricing-card-header">
+                        <span class="plan-name">PROFESSIONAL</span>
+                        <div class="plan-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount" data-monthly="99" data-yearly="79">99</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p class="plan-billing">billed monthly</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="feature-check">✓</span> Unlimited projects</li>
+                        <li><span class="feature-check">✓</span> Advanced analytics</li>
+                        <li><span class="feature-check">✓</span> 24-hour support response</li>
+                        <li><span class="feature-check">✓</span> Full API access</li>
+                        <li><span class="feature-check">✓</span> Priority support</li>
+                        <li><span class="feature-check">✓</span> Team collaboration</li>
+                        <li><span class="feature-check">✓</span> Custom integrations</li>
+                    </ul>
+                    <a href="#" class="pricing-cta pricing-cta-primary magnetic-btn">
+                        <span>Get Started</span>
+                    </a>
+                    <p class="plan-description">Ideal for growing teams and businesses</p>
+                </article>
+
+                <!-- Enterprise Plan -->
+                <article class="pricing-card glass-card reveal-on-scroll" data-plan="enterprise" style="--delay: 0.2s">
+                    <div class="pricing-card-header">
+                        <span class="plan-name">ENTERPRISE</span>
+                        <div class="plan-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount" data-monthly="299" data-yearly="239">299</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p class="plan-billing">billed monthly</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="feature-check">✓</span> Everything in Professional</li>
+                        <li><span class="feature-check">✓</span> Custom solutions</li>
+                        <li><span class="feature-check">✓</span> Dedicated account manager</li>
+                        <li><span class="feature-check">✓</span> 1-hour support response</li>
+                        <li><span class="feature-check">✓</span> SSO Authentication</li>
+                        <li><span class="feature-check">✓</span> Advanced security</li>
+                        <li><span class="feature-check">✓</span> Custom contracts</li>
+                        <li><span class="feature-check">✓</span> SLA agreement</li>
+                    </ul>
+                    <a href="#" class="pricing-cta magnetic-btn">
+                        <span>Contact Sales</span>
+                    </a>
+                    <p class="plan-description">For large organizations with specific needs</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto Section - DESTRUCTURED & PREMIUM -->
+    <section class="manifesto-section" id="manifesto">
+        <div class="manifesto-bg-text">THE CODE</div>
+        <div class="manifesto-content">
+            <div class="manifesto-col col-left reveal-on-scroll reveal-skew">
+                <h2 class="manifesto-title">
+                    <span class="block-reveal">We Don't Just</span>
+                    <span class="block-reveal">Build Websites.</span>
+                </h2>
+            </div>
+            <div class="manifesto-col col-right">
+                <div class="manifesto-card card-1 reveal-on-scroll reveal-skew" style="--delay: 0.1s">
+                    <span class="card-num">01</span>
+                    <h3>We Craft Legacies.</h3>
+                    <p>In a digital world full of noise, we create signals. Bold, definitive, and impossible to ignore.
+                    </p>
+                </div>
+                <div class="manifesto-card card-2 reveal-on-scroll reveal-skew" style="--delay: 0.3s">
+                    <span class="card-num">02</span>
+                    <h3>Chaos Organized.</h3>
+                    <p>We embrace the destructured aesthetic to break the grid, but keep the user flow intuitive and
+                        seamless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - WARP DRIVE (Awwwards 2026) -->
+    <section class="testimonials-section-warp" id="testimonials">
+        <div class="warp-sticky-container">
+            <div class="warp-bg-text">VOICES</div>
+
+            <!-- 3D Stage -->
+            <div class="warp-stage">
+                <!-- Card 1 -->
+                <div class="warp-card-container" data-speed="1.2" data-offset="0">
+                    <div class="warp-card glass-card">
+                        <div class="warp-quote">"</div>
+                        <p class="warp-text">Arooth didn't just build a site; they built a digital monument. The ROI was
+                            immediate.</p>
+                        <div class="warp-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #FF6B00, #FFCC33);">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Alex V.</span>
+                                <span class="author-role">Founder, Nexus</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="warp-card-container" data-speed="0.9" data-offset="200">
+                    <div class="warp-card glass-card">
+                        <div class="warp-quote">"</div>
+                        <p class="warp-text">The level of detail is terrifyingly good. They obsessed over pixels I
+                            didn't verify existed.</p>
+                        <div class="warp-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #60A5FA, #3B82F6);">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Elena R.</span>
+                                <span class="author-role">CTO, Vertex</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="warp-card-container" data-speed="1.5" data-offset="400">
+                    <div class="warp-card glass-card">
+                        <div class="warp-quote">"</div>
+                        <p class="warp-text">A visual language that speaks before you read a word. Simply masterful.</p>
+                        <div class="warp-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #10B981, #34D399);">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Marcus C.</span>
+                                <span class="author-role">Director, MoMA Dig.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="warp-card-container" data-speed="1.1" data-offset="600">
+                    <div class="warp-card glass-card">
+                        <div class="warp-quote">"</div>
+                        <p class="warp-text">We asked for the future. They delivered it, gift-wrapped in code.</p>
+                        <div class="warp-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #8B5CF6, #C4B5FD);">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah L.</span>
+                                <span class="author-role">VP, FutureCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 (Visual Anchor) -->
+                <div class="warp-card-container" data-speed="1.3" data-offset="800">
+                    <div class="warp-card glass-card special-card">
+                        <div class="warp-quote">★</div>
+                        <p class="warp-text">10/10. Visual excellence defined.</p>
+                        <div class="warp-author">
+                            <div class="author-info">
+                                <span class="author-name">Awwwards Jury</span>
+                                <span class="author-role">2025 Review</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Indicator -->
+            <div class="warp-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dithering Card Section -->
+    <section class="dithering-section" id="contact">
+        <div class="section-container">
+            <div class="dithering-card">
+                <!-- WebGL Canvas -->
+                <canvas id="dithering-canvas" class="dithering-canvas" aria-hidden="true"></canvas>
+
+                <div class="dithering-content reveal-on-scroll">
+                    <!-- Badge -->
+                    <div class="dithering-badge">
+                        <span class="badge-dot">
+                            <span class="dot-ping"></span>
+                            <span class="dot-center"></span>
+                        </span>
+                        AI-Powered Writing
+                    </div>
+
+                    <!-- Heading -->
+                    <h2 class="dithering-title">
+                        Your words, <br>
+                        <span>delivered perfectly.</span>
+                    </h2>
+
+                    <!-- Description -->
+                    <p class="dithering-description">
+                        Join 2,847 founders using the only AI that understands the nuance of your voice.
+                        Clean, precise, and uniquely yours.
+                    </p>
+
+                    <!-- Button -->
+                    <a href="#" class="dithering-btn magnetic-btn">
+                        <span>Start Typing</span>
+                        <svg class="dithering-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">Arooth</span>
+                    </a>
+                    <p class="footer-tagline">Crafting digital experiences that inspire and convert.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Development</a></li>
+                        <li><a href="#">Branding</a></li>
+                        <li><a href="#">Strategy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <a href="mailto:hello@arooth.com" class="footer-email">hello@arooth.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Arooth. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
